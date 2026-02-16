@@ -1,0 +1,5 @@
+{
+  "name": "Pixel Quest: Bullet RPG",
+  "description": "A top-down 2D pixel-art bullet-hell RPG with progression, upgrades, and smooth WASD combat.",
+  "requestFramePermissions": []
+}
